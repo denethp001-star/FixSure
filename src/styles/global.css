@@ -1,0 +1,193 @@
+/* ===============================
+   GLOBAL RESET
+=============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BODY
+=============================== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* ===============================
+   HEADINGS
+=============================== */
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ===============================
+   TEXT
+=============================== */
+p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ===============================
+   INPUTS
+=============================== */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #2563eb;
+}
+
+/* ===============================
+   BUTTONS
+=============================== */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   CARDS
+=============================== */
+.card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   LAYOUT CONTAINER
+=============================== */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===============================
+   STATUS COLORS
+=============================== */
+.status-success {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.status-warning {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.status-danger {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.status-info {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* ===============================
+   FLEX HELPERS
+=============================== */
+.flex {
+  display: flex;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===============================
+   SPACING
+=============================== */
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+
+/* ===============================
+   CHAT UI
+=============================== */
+.chat-message {
+  padding: 10px 12px;
+  border-radius: 12px;
+  max-width: 70%;
+  margin-bottom: 10px;
+}
+
+.chat-left {
+  background: #e2e8f0;
+}
+
+.chat-right {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}
